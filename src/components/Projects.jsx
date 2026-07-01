@@ -1,84 +1,64 @@
-import profile from "../assets/profile1.jpg";
+import ProjectCard from "./ProjectCard";
+import hiwas from "../assets/hiwas.jpg";
+import healing from "../assets/healing.png";
+import maternal from "../assets/maternal.png";
+const projects = [
+  {
+    title: "Maternal health and infant nutrition system",
+    description:
+      "a health care system for pregnant women and to thier infant childrens",
+    image:
+      maternal,
+    github: "#",
+    demo: "#",
+  },
+
+  {
+    title: "Hiwas",
+    description:
+      "a news later on health and biomedical machines and equipments",
+    image:
+      hiwas,
+    github: "https://github.com/akinahombiruk/hiwas-npp",
+    demo: "https://hiwasnewspp.netlify.app/",
+  },
+
+  {
+    title: "healing society",
+    description:
+      "a website to heal for womens who had a trumatic expriences ",
+    image:
+      healing,
+    github: "https://github.com/akinahombiruk/healingsociety",
+    demo: "#",
+  },
+
+
+];
 
 function Projects() {
-  const projects = [
-    {
-      title: "Border Incident Dashboard",
-      tech: "ASP.NET Core MVC",
-      image:
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f",
-    },
-    {
-      title: "Friendship Status System",
-      tech: "Entity Framework",
-      image:
-        "https://images.unsplash.com/photo-1551434678-e076c223a692",
-    },
-    {
-      title: "Magazine Website",
-      tech: "React",
-      image:
-        "https://images.unsplash.com/photo-1499750310107-5fef28a66643",
-    },
-    {
-      title: "Women's Healing Website",
-      tech: "Tailwind CSS",
-      image:
-        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3",
-    },
-    {
-      title: "Portfolio Website",
-      tech: "React",
-      image: profile,
-    },
-    {
-      title: "Ride Hailing App",
-      tech: "React Native",
-      image:
-        "https://images.unsplash.com/photo-1556740749-887f6717d7e4",
-    },
-  ];
-
   return (
     <section
       id="projects"
-      className="max-w-7xl mx-auto px-6 py-24"
+      className="max-w-7xl mx-auto px-6 py-28"
     >
-      <div className="flex justify-between items-center">
-        <div>
-          <p className="uppercase tracking-[4px] text-[#b08f7a] text-sm">
-            Featured Projects
-          </p>
+      <p className="uppercase tracking-[4px] text-[#b08f7a] text-sm">
+        Portfolio
+      </p>
 
-          <h2 className="heading-font text-6xl mt-4">
-            Things I've Built.
-          </h2>
-        </div>
-      </div>
+      <h2 className="heading-font text-6xl mt-4">
+        Featured Projects
+      </h2>
 
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
+
         {projects.map((project, index) => (
-          <div
+          <ProjectCard
             key={index}
-            className="bg-white rounded-3xl overflow-hidden border border-[#ece6e1] hover:-translate-y-2 transition duration-300"
-          >
-            <img
-              src={project.image}
-              alt={project.title}
-              className="h-56 w-full object-cover"
-            />
-
-            <div className="p-6">
-              <h3 className="text-xl font-semibold">
-                {project.title}
-              </h3>
-
-              <p className="text-[#b08f7a] mt-2">
-                {project.tech}
-              </p>
-            </div>
-          </div>
+            {...project}
+          />
         ))}
+
       </div>
     </section>
   );

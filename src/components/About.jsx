@@ -33,7 +33,7 @@ function About() {
 
             <li>🎨 UI/UX Enthusiast</li>
 
-            <li>📱 Social Media Manager</li>
+          
 
           </ul>
         </div>

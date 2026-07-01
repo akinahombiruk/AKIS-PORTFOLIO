@@ -21,9 +21,14 @@ function Navbar() {
           <FiMoon />
         </button>
 
-        <button className="hidden md:block border border-[#d7c5b8] px-6 py-3 rounded-xl">
-          Let's Connect
-        </button>
+       <a
+  href="https://www.linkedin.com/in/akinahom-biruk"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="hidden md:block border border-[#d7c5b8] px-6 py-3 rounded-xl"
+>
+  Let's Connect
+</a>
       </div>
 
     </nav>
